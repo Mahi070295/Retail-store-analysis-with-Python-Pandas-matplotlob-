@@ -1,4 +1,4 @@
-# Retail-store-analysis-with-Python-Pandas-matplotlob-
+# Retail-store-analysis-with-Python-Pandas-matplotlib-
 This project includes cleaning of data in a organized  manner and then analysed and visualised the data for exploring business insights.
 This project demonstrates an end-to-end retail sales analysis workflow using Python, covering data cleaning, feature engineering, exploratory data analysis (EDA), and business insights generation.
 The objective is to analyze transactional retail data and extract actionable insights that can support business decision-making.
